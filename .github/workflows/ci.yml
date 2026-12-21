@@ -30,6 +30,9 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run lint
+      # TypeScript 7 (tsc). `typescript` itself is the TS 6 compatibility package,
+      # because typescript-eslint and next build still need the TS 6 API.
+      - run: npm run typecheck
 
   audit:
     name: Security audit

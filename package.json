@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "serve out -l 3000 --no-clipboard",
     "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
     "build-data": "node scripts/build_data.js",
     "test": "jest",
     "test:watch": "jest --watch",
@@ -37,6 +38,7 @@
     "@types/node": "^26",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "csv-parse": "^7.0.3",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
@@ -44,7 +46,7 @@
     "jest-environment-jsdom": "^30.5.2",
     "serve": "14.2.8",
     "tailwindcss": "^4",
-    "typescript": "^5.9.3",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
     "xlsx": "^0.18.5"
   },
   "engines": {
