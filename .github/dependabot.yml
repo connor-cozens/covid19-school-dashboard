@@ -6,6 +6,11 @@ updates:
       interval: weekly
       day: monday
     open-pull-requests-limit: 10
+    ignore:
+      # TypeScript 7 has no JS API yet, so typescript-eslint (via eslint-config-next)
+      # can't load it. Remove this once typescript-eslint supports TS 7.
+      - dependency-name: typescript
+        versions: [">=7"]
     groups:
       # One PR a week for all minor/patch bumps; majors arrive as their own PRs
       npm-minor-and-patch:
